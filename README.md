@@ -1,9 +1,172 @@
+<div align="center">
 
-<h1 align="center"> Hy There👋 I'm Yuvraj Alone</h1>
+# hey, i'm yuvraj.
 
+### i write code that writes code. then i debug both.
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yuvrajalone12@gmail.com) 
+full-stack software engineer based in nagpur, india 🇮🇳
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![DaisyUI](https://img.shields.io/badge/daisyui-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+[linkedin](https://www.linkedin.com/in/yuvraj-alone/) &nbsp; / &nbsp; [email](mailto:yuvrajalone12@gmail.com) &nbsp; / &nbsp; [github](https://github.com/YuvrajAlone)
+
+<br>
+
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,postgres,mongodb,tailwind,git&theme=dark" />
+
+</div>
+
+<br>
+
+## `whoami`
+
+I like building things that start with *"wouldn't it be cool if..."*
+and end up running in someone's browser.
+
+I've built an AI that generates websites, a platform where developers
+can interview each other, and software that someone actually paid for.
+
+I'm particularly interested in the overlap between software engineering,
+artificial intelligence, and building products people enjoy using.
+
+Previously a Software Engineering Intern at **Unilize**.
+
+<br>
+
+## `~/projects`
+
+### 🐙 Octo &nbsp; — &nbsp; What if websites could build themselves?
+
+> Describe it. Generate it. Edit it. Ship it.
+
+An AI-powered website builder I built during my internship at Unilize.
+Give it a plain-English description and it generates a working React
+application. Want to change something? Just ask.
+
+The interesting engineering problems were somewhere behind the prompt.
+
+- Planning entire project structures before generating code.
+- Generating multiple source files in parallel without losing data.
+- Recovering individual failed generations without starting over.
+- Automatically fixing broken imports and common TSX errors.
+- Editing existing code through natural language while preserving context.
+- Running live previews and exporting locally runnable projects.
+
+`TypeScript` `React` `OpenAI` `LangChain` `PostgreSQL` `Sandpack` `Vite`
+
+<br>
+
+### ⚡ Skillio &nbsp; — &nbsp; LeetCode meets Google Meet.
+
+> One tab. Two developers. One increasingly suspicious silence.
+
+A technical interview platform where developers can practice coding
+problems or run live mock interviews.
+
+The interviewer can see the candidate's code, execution results,
+and questionable variable names in real time.
+
+- Live video calls and instant messaging.
+- Synchronized coding sessions and execution results.
+- In-browser code execution for JavaScript, Python, and Java.
+- Interview rooms with host controls and participant permissions.
+- Solo practice mode for when nobody's online.
+
+`React` `Node.js` `Express` `MongoDB` `Stream` `Monaco Editor` `OneCompiler`
+
+<br>
+
+### 🎱 Backstage &nbsp; — &nbsp; Someone actually paid for this.
+
+> A real business problem, a few thousand lines of code, and a customer.
+
+Built and sold a management platform for a snooker club to handle
+matches, payments, and player balances.
+
+Club owners get a dashboard to manage operations. Players get access
+to their payment history and outstanding balances.
+
+- Singles and doubles match management.
+- Frame-by-frame match tracking.
+- Payment recording and balance management.
+- Role-based dashboards and access control.
+- PostgreSQL-backed session authentication.
+
+`React` `Node.js` `Express` `PostgreSQL`
+
+<br>
+
+## `~/toolbox`
+
+<table>
+<tr>
+<td><b>Languages</b></td>
+<td>TypeScript, JavaScript, SQL, HTML, CSS</td>
+</tr>
+<tr>
+<td><b>Frontend</b></td>
+<td>React, Next.js, Tailwind CSS, Vite</td>
+</tr>
+<tr>
+<td><b>Backend</b></td>
+<td>Node.js, Express.js, REST APIs, Inngest</td>
+</tr>
+<tr>
+<td><b>Databases</b></td>
+<td>PostgreSQL, MongoDB, Drizzle ORM</td>
+</tr>
+<tr>
+<td><b>AI</b></td>
+<td>OpenAI API, LangChain, LLM Orchestration</td>
+</tr>
+<tr>
+<td><b>Real-Time</b></td>
+<td>Stream Video, Stream Chat, Event Synchronization</td>
+</tr>
+<tr>
+<td><b>Tools</b></td>
+<td>Git, GitHub, Bitbucket, Sandpack, Monaco Editor</td>
+</tr>
+</table>
+
+<br>
+
+## `~/rabbit-holes`
+
+Things I find myself reading about when I should probably be sleeping.
+
+- How AI coding agents understand and modify existing codebases.
+- Making unreliable LLM outputs work inside reliable software.
+- What happens when multiple processes write to the same data.
+- Designing backends that survive their own success.
+- Why some ridiculously simple products become great businesses.
+
+<br>
+
+## `git log`
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YuvrajAlone&bg_color=00000000&color=8b949e&line=58a6ff&point=58a6ff&area=true&area_color=1f6feb&hide_border=true&hide_title=true" width="100%" />
+
+</div>
+
+<br>
+
+## `ping me`
+
+Building something interesting? Looking for someone who enjoys
+working across the stack and figuring things out along the way?
+
+I'm open to engineering opportunities and interesting side quests.
+
+**[LinkedIn ↗](https://www.linkedin.com/in/yuvraj-alone/)** &nbsp; · &nbsp;
+**[Email ↗](mailto:yuvrajalone12@gmail.com)**
+
+<br>
+
+---
+
+<div align="center">
+
+<sub>still figuring things out. shipping in the meantime.</sub>
+
+</div>
