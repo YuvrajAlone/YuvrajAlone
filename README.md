@@ -27,13 +27,16 @@ can interview each other, and software that someone actually paid for.
 I'm particularly interested in the overlap between software engineering,
 artificial intelligence, and building products people enjoy using.
 
-Previously a Software Engineering Intern at **Unilize**.
+Previously a Software Engineering Intern at **[Unilize](https://drive.google.com/file/d/1n8i_T3K93I3GTRj1rhM90AWMPBdfi5Qc/view?usp=sharing)**.
+
+[Internship Certificate ↗](https://drive.google.com/file/d/1X6nLd2JPdTVvlDqfzNdZXLR8WOqy7iBK/view?usp=sharing) &nbsp; · &nbsp;
+[Letter of Recommendation ↗](https://drive.google.com/file/d/1wzkaHG1CFlaiwWE0EpbrSwj-1jwVVxlT/view?usp=sharing)
 
 <br>
 
 ## `~/projects`
 
-### 🐙 Octo &nbsp; — &nbsp; What if websites could build themselves?
+### 🐙 [Octo ↗](https://octo-build.vercel.app/) &nbsp; — &nbsp; What if websites could build themselves?
 
 > Describe it. Generate it. Edit it. Ship it.
 
@@ -52,9 +55,11 @@ The interesting engineering problems were somewhere behind the prompt.
 
 `TypeScript` `React` `OpenAI` `LangChain` `PostgreSQL` `Sandpack` `Vite`
 
+[![Live Demo](https://img.shields.io/badge/↗_TRY_OCTO-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://octo-build.vercel.app/)
+
 <br>
 
-### ⚡ Skillio &nbsp; — &nbsp; LeetCode meets Google Meet.
+### ⚡ [Skillio ↗](https://skillio-web.vercel.app/) &nbsp; — &nbsp; LeetCode meets Google Meet.
 
 > One tab. Two developers. One increasingly suspicious silence.
 
@@ -72,11 +77,13 @@ and questionable variable names in real time.
 
 `React` `Node.js` `Express` `MongoDB` `Stream` `Monaco Editor` `OneCompiler`
 
+[![Live Demo](https://img.shields.io/badge/↗_TRY_SKILLIO-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://skillio-web.vercel.app/)
+
 <br>
 
-### 🎱 Backstage &nbsp; — &nbsp; Someone actually paid for this.
+### 🎱 [Backstage ↗](https://backstage-snooker.vercel.app/) &nbsp; — &nbsp; Someone actually paid for this.
 
-> A real business problem, a few thousand lines of code, and a customer.
+> A real business problem, some code, and a paying customer.
 
 Built and sold a management platform for a snooker club to handle
 matches, payments, and player balances.
@@ -91,6 +98,8 @@ to their payment history and outstanding balances.
 - PostgreSQL-backed session authentication.
 
 `React` `Node.js` `Express` `PostgreSQL`
+
+[![Live Demo](https://img.shields.io/badge/↗_VISIT_BACKSTAGE-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://backstage-snooker.vercel.app/)
 
 <br>
 
@@ -159,7 +168,8 @@ working across the stack and figuring things out along the way?
 I'm open to engineering opportunities and interesting side quests.
 
 **[LinkedIn ↗](https://www.linkedin.com/in/yuvraj-alone/)** &nbsp; · &nbsp;
-**[Email ↗](mailto:yuvrajalone12@gmail.com)**
+**[Email ↗](mailto:yuvrajalone12@gmail.com)** &nbsp; · &nbsp;
+**[GitHub ↗](https://github.com/YuvrajAlone)**
 
 <br>
 
